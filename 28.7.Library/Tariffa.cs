@@ -41,5 +41,13 @@ namespace _28._7.Library
 
         public DateTime PeriodoDellaAnno { get; set; }
         public int Prezzo { get; set; }
+
+        public override string ToString()
+        {
+            return $"Tipo camera: {TipoCamera} | " +
+                   $"Trattamento: {Trattamento} | " +
+                   $"Periodo dell'anno: {PeriodoDellaAnno} | " +
+                   $"Prezzo: {Prezzo}";
+        }
     }
 }
